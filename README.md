@@ -1,124 +1,92 @@
-<div align="center">
+<!--
+  GitHub Profile README
+  Repository: https://github.com/Akashkumar026/Akashkumar026
+  Replace the banner image paths below if you use different asset names.
+--><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0E7490&height=190&section=header&text=AKASHKUMAR%20S&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Computer%20Science%20%7C%20Full-Stack%20Developer&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Akashkumar S profile banner"/><a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+useful+digital+experiences;Exploring+AI%2C+Agriculture+%26+Healthcare;Developing+web%2C+mobile+%26+IoT+solutions;Always+learning.+Always+building." alt="Animated introduction"/>
+</a><p>
+  <a href="https://akashkumar026.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://github.com/Akashkumar026"><img src="https://img.shields.io/badge/GitHub-Akashkumar026-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="mailto:akash201926@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p></div>About
+I'm a B.E. Computer Science and Engineering student (2024–2028) at Mahendra Engineering College, Tamil Nadu. I enjoy turning ideas into practical software, from full-stack platforms and Android applications to AI-assisted and IoT-based systems.
 
-# AKASHKUMAR S
-
-### Computer Science & Engineering Student · Full-Stack Developer
-
-Building practical technology for **Agriculture, Healthcare & Everyday Problems.**
-
-[Portfolio](https://akashkumar026.github.io/) · [GitHub](https://github.com/Akashkumar026) · [Email](mailto:akash201926@gmail.com)
-
-</div>
-
----
-
-## About Me
-
-I'm a Computer Science and Engineering student at **Mahendra Engineering College, Tamil Nadu (2024–2028)**, interested in building scalable applications and solving real-world problems through technology.
-
-My work spans full-stack web development, Android applications, AI-powered solutions, and IoT systems, with a particular focus on agriculture and healthcare.
-
-- 💻 Developing full-stack applications and mobile solutions.
-- 🌱 Exploring AI applications in agriculture and sustainability.
-- 🏥 Building technology-driven healthcare solutions.
-- ⚙️ Interested in IoT, automation, and intelligent systems.
-- 🤖 Using AI-assisted development tools while reviewing and validating generated code.
-
----
-
-## Featured Projects
-
-### 🌾 [AgriLoop AI](https://github.com/Akashkumar026/AgriLoop-AI)
-
-**Connecting agriculture through a circular economy.**
-
-A circular agriculture platform connecting farmers, customers, delivery agents, and warehouses. Includes AI-assisted produce grading and a compost loop that returns biofertiliser to farms.
-
-`Flutter` `FastAPI` `PostgreSQL` `AI`
-
-### 🌿 [AgriVision AI](https://github.com/Akashkumar026/agrivision-ai)
-
-**On-device AI for smarter crop health screening.**
-
-An offline-first Android application that analyses crop leaf images for rice, tomato, groundnut, chilli, and radish diseases. Features Grad-CAM visual explanations and farmer guidance based on TNAU and ICAR sources.
-
-`Flutter` `LiteRT` `FastAPI` `Computer Vision`
-
-### 🏥 [Omedico — Book A Doctor](https://github.com/Akashkumar026/BOOK-A-DOCTOR)
-
-**Simplifying healthcare appointment management.**
-
-A healthcare appointment platform with patient, doctor, and administrator roles, medical record management, and a token-based waiting queue.
-
-`React` `Node.js` `Express.js` `MongoDB`
-
-### 📊 [Real Estate Price Dashboard](https://github.com/Akashkumar026/Real-Estate-Price-Prediction-Tableau)
-
-**Understanding property valuation through data.**
-
-An interactive Tableau dashboard analysing Tamil Nadu property data, including district-wise price per square foot, property age, amenities, and valuation trends.
-
-`Tableau` `Data Analytics` `Data Visualisation`
-
-### 🌐 [Personal Portfolio](https://akashkumar026.github.io/)
-
-A personal portfolio website showcasing my background, technical interests, and development projects.
-
-`HTML` `CSS` `JavaScript`
-
-### 🖱️ [ESP32 BLE Air Mouse](https://github.com/Akashkumar026/IOT)
-
-**Gesture-controlled interaction using embedded systems.**
-
-An ESP32 and MPU6050-based gesture mouse that operates as a standard Bluetooth HID device without requiring additional drivers or a USB dongle.
-
-`ESP32` `Arduino C++` `MPU6050` `Bluetooth LE`
-
----
-
-## Technical Skills
-
-| Category | Technologies |
-|:--|:--|
-| **Programming Languages** | Python, Java, C, JavaScript |
-| **Mobile Development** | Flutter, Dart |
-| **Frontend** | React, HTML, CSS |
-| **Backend Development** | Node.js, Express.js, FastAPI |
-| **Databases** | MySQL, MongoDB, PostgreSQL |
-| **Data & Visualisation** | Tableau |
-| **IoT & Embedded Systems** | ESP32, Arduino |
-| **Tools** | Git, GitHub, Antigravity |
-
----
-
-## Certifications & Learning
-
-**Cisco Networking Academy**
+My project interests currently centre on agriculture, healthcare, computer vision, and connected devices.
+- Building full-stack web and mobile applications.
+- Exploring practical AI and on-device machine learning.
+- Developing technology for agriculture and healthcare.
+- Learning more about IoT, automation, and system design.
+- Using AI-assisted coding tools while reviewing and validating the generated code.
+Selected Projects
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌾 <a href="https://github.com/Akashkumar026/AgriLoop-AI">AgriLoop AI</a></h3>
+      <p>A circular agriculture platform connecting farmers, customers, delivery agents, and warehouses. Includes AI-assisted produce grading and a compost loop that returns biofertiliser to farms.</p>
+      <p><sub>Flutter · FastAPI · PostgreSQL</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌿 <a href="https://github.com/Akashkumar026/agrivision-ai">AgriVision AI</a></h3>
+      <p>An offline-first Android app for screening rice, tomato, groundnut, chilli, and radish leaf diseases, with Grad-CAM explanations and farmer guidance based on TNAU and ICAR sources.</p>
+      <p><sub>Flutter · LiteRT · FastAPI · Computer Vision</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏥 <a href="https://github.com/Akashkumar026/BOOK-A-DOCTOR">Omedico / Book A Doctor</a></h3>
+      <p>A doctor appointment platform with patient, doctor, and admin roles, medical record management, and a token-based waiting queue.</p>
+      <p><sub>React · Node.js · Express.js · MongoDB</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 <a href="https://github.com/Akashkumar026/Real-Estate-Price-Prediction-Tableau">Real Estate Price Dashboard</a></h3>
+      <p>An interactive Tableau dashboard analysing Tamil Nadu property data, district-wise price per sq ft, amenities, building age, and valuation trends.</p>
+      <p><sub>Tableau · Data Analytics · Visualisation</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 <a href="https://akashkumar026.github.io/">Personal Portfolio</a></h3>
+      <p>A one-page portfolio presenting my background, technical interests, and development projects.</p>
+      <p><sub>HTML · CSS · JavaScript</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🖱️ <a href="https://github.com/Akashkumar026/IOT">ESP32 BLE Air Mouse</a></h3>
+      <p>A gesture-controlled mouse using an ESP32 and MPU6050, operating as a standard Bluetooth HID device without an extra dongle.</p>
+      <p><sub>ESP32 · Arduino C++ · MPU6050 · Bluetooth</sub></p>
+    </td>
+  </tr>
+</table>Tech Stack
+<div align="center">Languages
+<img src="https://skillicons.dev/icons?i=python,java,c,js,dart&theme=dark" alt="Python, Java, C, JavaScript and Dart"/>Web & Backend
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,html,css&theme=dark" alt="React, Node.js, Express, FastAPI, HTML and CSS"/>Databases & Tools
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,git,github,vscode&theme=dark" alt="MySQL, MongoDB, PostgreSQL, Git, GitHub and VS Code"/>Mobile & Hardware
+<img src="https://skillicons.dev/icons?i=flutter,arduino&theme=dark" alt="Flutter and Arduino"/></div>Area	Skills
+Programming	Python, Java, C, JavaScript, Dart
+Frontend & Mobile	React, HTML, CSS, Flutter
+Backend	Node.js, Express.js, FastAPI
+Databases	MySQL, MongoDB, PostgreSQL
+Data Visualisation	Tableau
+IoT & Embedded	ESP32, Arduino
+Tools	Git, GitHub, VS Code, Antigravity
+GitHub Activity
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Akashkumar026&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&include_all_commits=true" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akashkumar026&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages"/><img src="https://streak-stats.demolab.com?user=Akashkumar026&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/></div>Certifications
+Cisco Networking Academy
 - Cybersecurity Essentials
 - Endpoint Security
 - Network Defense
 - Cyber Threat Management
-
-**NPTEL**
+NPTEL
 - Introduction to Internet of Things — Elite + Silver
 - Programming in Java
+What’s Next?
+🎯 Seeking software development internship opportunities.
 
----
+Interested in contributing to projects involving full-stack development, AI-powered applications, mobile development, and IoT.
+<div align="center">Let's Connect
+<a href="https://akashkumar026.github.io/">Portfolio</a> ·
+<a href="https://github.com/Akashkumar026">GitHub</a> ·
+<a href="mailto:akash201926@gmail.com">Email</a>
 
-## Currently
-
-🎯 **Open to Software Development Internships**
-
-Interested in opportunities involving full-stack development, AI-powered applications, mobile development, and IoT.
-
----
-
-<div align="center">
-
-**Let's Connect**
-
-[🌐 Portfolio](https://akashkumar026.github.io/) &nbsp; · &nbsp; [💻 GitHub](https://github.com/Akashkumar026) &nbsp; · &nbsp; [✉️ Email](mailto:akash201926@gmail.com)
-
-*Building. Learning. Improving.*
-
-</div>
+<sub>Building with curiosity. Learning through practice. Improving with every project.</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0E7490&height=100&section=footer" width="100%" alt="Decorative footer"/></div
