@@ -2,22 +2,42 @@
   GitHub Profile README
   Repository: https://github.com/Akashkumar026/Akashkumar026
   Replace the banner image paths below if you use different asset names.
---><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0E7490&height=190&section=header&text=AKASHKUMAR%20S&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Computer%20Science%20%7C%20Full-Stack%20Developer&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Akashkumar S profile banner"/><a href="https://git.io/typing-svg">
+-->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0E7490&height=190&section=header&text=AKASHKUMAR%20S&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Computer%20Science%20%7C%20Full-Stack%20Developer&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Akashkumar S profile banner"/>
+
+<a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+useful+digital+experiences;Exploring+AI%2C+Agriculture+%26+Healthcare;Developing+web%2C+mobile+%26+IoT+solutions;Always+learning.+Always+building." alt="Animated introduction"/>
-</a><p>
+</a>
+
+<p>
   <a href="https://akashkumar026.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://github.com/Akashkumar026"><img src="https://img.shields.io/badge/GitHub-Akashkumar026-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="mailto:akash201926@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p></div>About
-I'm a B.E. Computer Science and Engineering student (2024–2028) at Mahendra Engineering College, Tamil Nadu. I enjoy turning ideas into practical software, from full-stack platforms and Android applications to AI-assisted and IoT-based systems.
+</p>
 
-My project interests currently centre on agriculture, healthcare, computer vision, and connected devices.
+</div>
+
+---
+
+## About
+
+I'm a **B.E. Computer Science and Engineering student (2024–2028)** at **Mahendra Engineering College, Tamil Nadu**. I enjoy turning ideas into practical software, from full-stack platforms and Android applications to AI-assisted and IoT-based systems.
+
+My project interests currently centre on **agriculture, healthcare, computer vision, and connected devices**.
+
 - Building full-stack web and mobile applications.
 - Exploring practical AI and on-device machine learning.
 - Developing technology for agriculture and healthcare.
 - Learning more about IoT, automation, and system design.
 - Using AI-assisted coding tools while reviewing and validating the generated code.
-Selected Projects
+
+---
+
+## Selected Projects
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -55,38 +75,85 @@ Selected Projects
       <p><sub>ESP32 · Arduino C++ · MPU6050 · Bluetooth</sub></p>
     </td>
   </tr>
-</table>Tech Stack
-<div align="center">Languages
-<img src="https://skillicons.dev/icons?i=python,java,c,js,dart&theme=dark" alt="Python, Java, C, JavaScript and Dart"/>Web & Backend
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,html,css&theme=dark" alt="React, Node.js, Express, FastAPI, HTML and CSS"/>Databases & Tools
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,git,github,vscode&theme=dark" alt="MySQL, MongoDB, PostgreSQL, Git, GitHub and VS Code"/>Mobile & Hardware
-<img src="https://skillicons.dev/icons?i=flutter,arduino&theme=dark" alt="Flutter and Arduino"/></div>Area	Skills
-Programming	Python, Java, C, JavaScript, Dart
-Frontend & Mobile	React, HTML, CSS, Flutter
-Backend	Node.js, Express.js, FastAPI
-Databases	MySQL, MongoDB, PostgreSQL
-Data Visualisation	Tableau
-IoT & Embedded	ESP32, Arduino
-Tools	Git, GitHub, VS Code, Antigravity
-GitHub Activity
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Akashkumar026&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&include_all_commits=true" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akashkumar026&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages"/><img src="https://streak-stats.demolab.com?user=Akashkumar026&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/></div>Certifications
-Cisco Networking Academy
+</table>
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+### Languages
+<img src="https://skillicons.dev/icons?i=python,java,c,js,dart&theme=dark" alt="Python, Java, C, JavaScript and Dart"/>
+
+### Web & Backend
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,html,css&theme=dark" alt="React, Node.js, Express, FastAPI, HTML and CSS"/>
+
+### Databases & Tools
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,git,github,vscode&theme=dark" alt="MySQL, MongoDB, PostgreSQL, Git, GitHub and VS Code"/>
+
+### Mobile & Hardware
+<img src="https://skillicons.dev/icons?i=flutter,arduino&theme=dark" alt="Flutter and Arduino"/>
+
+</div>
+
+| Area | Skills |
+|:--|:--|
+| **Programming** | Python, Java, C, JavaScript, Dart |
+| **Frontend & Mobile** | React, HTML, CSS, Flutter |
+| **Backend** | Node.js, Express.js, FastAPI |
+| **Databases** | MySQL, MongoDB, PostgreSQL |
+| **Data Visualisation** | Tableau |
+| **IoT & Embedded** | ESP32, Arduino |
+| **Tools** | Git, GitHub, VS Code, Antigravity |
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Akashkumar026&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&include_all_commits=true" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akashkumar026&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages"/>
+
+<img src="https://streak-stats.demolab.com?user=Akashkumar026&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+
+</div>
+
+---
+
+## Certifications
+
+**Cisco Networking Academy**
 - Cybersecurity Essentials
 - Endpoint Security
 - Network Defense
 - Cyber Threat Management
-NPTEL
+
+**NPTEL**
 - Introduction to Internet of Things — Elite + Silver
 - Programming in Java
-What’s Next?
-🎯 Seeking software development internship opportunities.
+
+---
+
+## What’s Next?
+
+🎯 **Seeking software development internship opportunities.**
 
 Interested in contributing to projects involving full-stack development, AI-powered applications, mobile development, and IoT.
-<div align="center">Let's Connect
+
+---
+
+<div align="center">
+
+### Let's Connect
+
 <a href="https://akashkumar026.github.io/">Portfolio</a> ·
 <a href="https://github.com/Akashkumar026">GitHub</a> ·
 <a href="mailto:akash201926@gmail.com">Email</a>
 
 <sub>Building with curiosity. Learning through practice. Improving with every project.</sub>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0E7490&height=100&section=footer" width="100%" alt="Decorative footer"/></div
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0E7490&height=100&section=footer" width="100%" alt="Decorative footer"/>
+
+</div>
